@@ -13,25 +13,27 @@ _**function ray_tracing()**_
   for each #ray in #ray_bundle
     [#reflect_ray,#refract_ray,#terminated] = find_next_ray(#ray)
     unless (#terminated)
-      add_rays(#reflect_ray)
-      add_rays(#refract_ray)
+      #ray_bundle.add_rays(#reflect_ray)
+      #ray_bundle.add_rays(#refract_ray)
     end
   end
 ```
 _**function find_next_ray(#ray)**_
 ```
+  #terminated = true
   for each #optics in #optics_list
     for each #surface in #optics
       [#distance, #missed] = hit_test(#ray, #surface)
       unless (#missed)
         #candidate.add([#surface, #distance])
+        #terminated = false
       end
     end
   end
-  #shortest_surface = find_shortest(#candidate)
-  #reflect_ray = do_reflect(#ray, #shortest_surface)
-  #refract_ray = do_refract(#ray, #shortest_surface)
-  return [#reflect_ray ,#reflect_ray]
+  #closest_surface = find_shortest(#candidate)
+  #reflect_ray = do_reflect(#ray, #closest_surface)
+  #refract_ray = do_refract(#ray, #closest_surface)
+  return [#reflect_ray ,#reflect_ray, #terminated]
 
 ```
 
