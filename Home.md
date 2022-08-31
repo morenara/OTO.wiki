@@ -10,7 +10,17 @@
 ### Pseudo-code for Ray-tracing
 _**class Rays**_
 ```
-  Properties:
+  Properties (geometric):
+    position [x,y,z]
+    direction [dx,dy,dz]
+    generation [0,1,2,3...]
+    traced [true/false]
+    next_position [x,y,z]
+    *next_ray [*Rays]
+
+  Properties (optical):
+    wavelength [nm]
+    power [W]
 
   Methods:
 
