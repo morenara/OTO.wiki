@@ -8,7 +8,8 @@ Welcome to the OTO wiki!
 1. display ray paths
 
 **Pseudo-code for Ray-tracing**
-
+1. 333
+1. 32
 
 
 **whitepapers for the basic knowledge on geometry and optics.**
