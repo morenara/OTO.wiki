@@ -10,7 +10,10 @@
 ### Pseudo-code for Ray-tracing
 _**class Rays**_
 ```
-  
+  Properties:
+
+  Methods:
+
 ```
 _**function ray_tracing()**_
 ```
