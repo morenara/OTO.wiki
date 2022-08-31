@@ -15,9 +15,26 @@ _**function ray_tracing()**_
     unless (#terminated)
       add_rays(#reflect_ray)
       add_rays(#refract_ray)
-    end_of_unless
-  end_of_for
+    end
+  end
 ```
+_**function find_next_ray(#ray)**_
+```
+  for each #object in #object_list
+    for each #surface in #object
+      [#hit_position, #missed] = hit_test(#ray, #surface)
+      unless (#missed)
+      end
+    end
+    for each #position in #candidate_position
+
+    end
+       [#normal_vector] = get_normal(#hit_position, #surface)
+        #reflect_ray = refract(#ray, #normal_vector)
+
+  end
+```
+
 ### whitepapers for the basic knowledge on geometry and optics.
 
 * Calculating a surface normal
