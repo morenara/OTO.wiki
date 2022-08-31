@@ -8,7 +8,7 @@
 1. display ray paths
 
 ### Pseudo-code for Ray-tracing
-
+```
 for each #ray in #ray_bundle
 
   [#reflect_ray,#refract_ray,#terminated] = find_next_ray(#ray)
@@ -22,9 +22,7 @@ for each #ray in #ray_bundle
   end_of_unless
 
 end_of_for
-
-
-***
+```
 
 **whitepapers for the basic knowledge on geometry and optics.**
 
