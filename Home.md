@@ -8,20 +8,15 @@
 1. display ray paths
 
 ### Pseudo-code for Ray-tracing
+_**function ray_tracing()**_
 ```
-for each #ray in #ray_bundle
-
-  [#reflect_ray,#refract_ray,#terminated] = find_next_ray(#ray)
-
-  unless (#terminated)
-
-  add_rays(#reflect_ray)
-
-  add_rays(#refract_ray)
-
-  end_of_unless
-
-end_of_for
+  for each #ray in #ray_bundle
+    [#reflect_ray,#refract_ray,#terminated] = find_next_ray(#ray)
+    unless (#terminated)
+      add_rays(#reflect_ray)
+      add_rays(#refract_ray)
+    end_of_unless
+  end_of_for
 ```
 ### whitepapers for the basic knowledge on geometry and optics.
 
