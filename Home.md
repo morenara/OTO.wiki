@@ -8,6 +8,10 @@
 1. display ray paths
 
 ### Pseudo-code for Ray-tracing
+_**class Rays**_
+```
+  
+```
 _**function ray_tracing()**_
 ```
   for each #ray in #ray_bundle
@@ -31,8 +35,10 @@ _**function find_next_ray(#ray)**_
     end
   end
   #closest_surface = find_shortest(#candidate)
-  #reflect_ray = do_reflect(#ray, #closest_surface)
-  #refract_ray = do_refract(#ray, #closest_surface)
+  unless (#terminated)
+    #reflect_ray = do_reflect(#ray, #closest_surface)
+    #refract_ray = do_refract(#ray, #closest_surface)
+  end
   return [#reflect_ray ,#reflect_ray, #terminated]
 
 ```
