@@ -14,8 +14,18 @@ Welcome to the OTO wiki!
 **Pseudo-code for Ray-tracing**
 
 for each #ray in #ray_bundle
-  find next point (#ray)
-end for for
+
+  [#reflect_ray,#refract_ray,#terminated] = find_next_ray(#ray)
+
+  unless (#terminated)
+
+  add_rays(#reflect_ray)
+
+  add_rays(#refract_ray)
+
+  end_of_unless
+
+end_of_for
 
 
 ***
