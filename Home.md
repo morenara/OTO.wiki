@@ -7,10 +7,15 @@ Welcome to the OTO wiki!
 1. display objects
 1. display ray paths
 
-**Pseudo-code for Ray-tracing**
-1. 333
-1. 32
+***
 
+**Pseudo-code for Ray-tracing**
+for each ray in ray bundle
+
+end for for
+
+
+***
 
 **whitepapers for the basic knowledge on geometry and optics.**
 
