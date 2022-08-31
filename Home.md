@@ -22,6 +22,13 @@ _**class Rays**_
     wavelength [nm]
     power [W]
 
+  Properties (graphical):
+    linecolor [RRGGBB]
+    linewidth [#]
+    linetype [solid, dashed, dotted]
+    alpha [100%]
+    visible [true/false]
+
   Methods:
 
 ```
