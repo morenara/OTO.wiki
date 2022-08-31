@@ -1,17 +1,13 @@
 # Welcome to the OTO wiki!
 
-***
-
-**Code architecture:**
+### Code architecture:
 1. init rays
 1. init objects
 1. run ray-tracing
 1. display objects
 1. display ray paths
 
-***
-
-**Pseudo-code for Ray-tracing**
+### Pseudo-code for Ray-tracing
 
 for each #ray in #ray_bundle
 
