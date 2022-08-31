@@ -13,6 +13,7 @@ _**class Rays**_
   Properties (geometric):
     position [x,y,z]
     direction [dx,dy,dz]
+    OPL [#]
     generation [0,1,2,3...]
     traced [true/false]
     next_position [x,y,z]
