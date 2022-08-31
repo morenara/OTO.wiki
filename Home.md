@@ -23,8 +23,9 @@ for each #ray in #ray_bundle
 
 end_of_for
 ```
+### whitepapers for the basic knowledge on geometry and optics.
 
-**whitepapers for the basic knowledge on geometry and optics.**
-
-Calculating a surface normal
+* Calculating a surface normal
 https://en.wikipedia.org/wiki/Normal_(geometry)
+* Optics Book -
+https://users.physics.ox.ac.uk/~ewart/Optics%20Lectures%202007.pdf
