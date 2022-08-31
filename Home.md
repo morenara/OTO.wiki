@@ -13,8 +13,8 @@ Welcome to the OTO wiki!
 
 **Pseudo-code for Ray-tracing**
 
-for each ray in ray bundle
-
+for each #ray in #ray_bundle
+  find next point (#ray)
 end for for
 
 
