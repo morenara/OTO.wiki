@@ -1,5 +1,7 @@
 Welcome to the OTO wiki!
 
+***
+
 **Code architecture:**
 1. init rays
 1. init objects
@@ -10,6 +12,7 @@ Welcome to the OTO wiki!
 ***
 
 **Pseudo-code for Ray-tracing**
+
 for each ray in ray bundle
 
 end for for
