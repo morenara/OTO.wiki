@@ -20,19 +20,24 @@ _**function ray_tracing()**_
 ```
 _**function find_next_ray(#ray)**_
 ```
-  for each #object in #object_list
-    for each #surface in #object
-      [#hit_position, #missed] = hit_test(#ray, #surface)
+  for each #optics in #optics_list
+    for each #surface in #optics
+      [#distance, #missed] = hit_test(#ray, #surface)
       unless (#missed)
+        #candidate.add([#surface, #distance])
       end
     end
-    for each #position in #candidate_position
-
-    end
-       [#normal_vector] = get_normal(#hit_position, #surface)
-        #reflect_ray = refract(#ray, #normal_vector)
-
   end
+  #shortest_surface = find_shortest(#candidate)
+  #reflect_ray = do_reflect(#ray, #shortest_surface)
+  #refract_ray = do_refract(#ray, #shortest_surface)
+  return [#reflect_ray ,#reflect_ray]
+
+```
+
+```
+     [#normal_vector] = get_normal(#hit_position, #surface)
+     #reflect_ray = refract(#ray, #normal_vector)
 ```
 
 ### whitepapers for the basic knowledge on geometry and optics.
